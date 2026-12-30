@@ -1,5 +1,7 @@
 # Access Log API
 
+Project page: [vsntll.github.io/p/access-log-api](https://vsntll.github.io/p/access-log-api/)
+
 Small REST service for logging physical access events (badge swipes, door
 opens, etc). Built with Node.js, TypeScript, Express and PostgreSQL,
 containerized with Docker, and secured with Auth0 (OAuth2 / OIDC).
